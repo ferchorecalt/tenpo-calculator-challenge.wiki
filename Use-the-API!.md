@@ -1,7 +1,7 @@
-Welcome to the tenpo-calculator-challenge wiki!
+##Welcome to the tenpo-calculator-challenge wiki!
 
 
-### Signup user
+##### Signup user
 
 ----
 POST /auth/signup
@@ -11,7 +11,7 @@ POST /auth/signup
 }
 ----
 
-### Login user
+##### Login user
 
 ----
 POST /auth/login
@@ -20,7 +20,7 @@ POST /auth/login
 }
 ----
 
-### Perform add operation
+##### Perform add operation
 
 ----
 GET /add/?first_operator=4&second_operator=5
@@ -28,7 +28,7 @@ GET /add/?first_operator=4&second_operator=5
 Request header -> "Authorization": {JWTToken}
 ----
 
-### Logout user
+##### Logout user
 
 ----
 GET /auth/logout
